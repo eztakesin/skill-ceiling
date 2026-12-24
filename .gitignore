@@ -1,0 +1,13 @@
+node_modules/
+dist/
+shots/
+*.log
+.DS_Store
+
+# JetBrains: keep the project folders in the repository (the hackathon encourages committing
+# .idea, .junie and .air), but leave out the per-machine files inside .idea.
+.idea/workspace.xml
+.idea/shelf/
+.idea/usage.statistics.xml
+.idea/httpRequests/
+.idea/dataSources.local.xml
